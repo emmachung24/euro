@@ -3,7 +3,7 @@
   "step": 1,
   "enabled": true,
   "below": true,
-  "last_alert_price": 1422.59,
+  "last_alert_price": 1421.52,
   "last_digest": "2026-12-04-09",
   "last_update_id": 87180168,
   "recent": [
@@ -30,10 +30,14 @@
     [
       1796345432.270566,
       1421.87
+    ],
+    [
+      1796345718.210986,
+      1421.52
     ]
   ],
   "low_notified": 1482.51,
-  "low": 1421.87,
-  "low_at": "12/04 09:49",
+  "low": 1421.52,
+  "low_at": "12/04 09:54",
   "last_source_key": "naver_shb"
 }
