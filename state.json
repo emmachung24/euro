@@ -4,7 +4,7 @@
   "enabled": true,
   "below": true,
   "last_alert_price": 1421.52,
-  "last_digest": "2026-12-21-18",
+  "last_digest": "2026-12-21-21",
   "last_update_id": 87180168,
   "recent": [
     [
@@ -30,6 +30,10 @@
     [
       1797854717.362041,
       1427.93
+    ],
+    [
+      1797855018.90278,
+      1428.2
     ]
   ],
   "low_notified": 1482.51,
